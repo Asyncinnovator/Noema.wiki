@@ -5,8 +5,11 @@ Noema requires **Python 3.13 or newer**.
 ## Install
 
 ```bash
-pip install noema
+pip install noema-rag
 ```
+
+The package is named `noema-rag` on PyPI, and you still `import noema`. Do not install the
+separate `noema` package from PyPI. It is an unrelated project that uses the same import name.
 
 Noema parses text with spaCy. If the English model is not already present in your environment,
 install it:
@@ -23,14 +26,14 @@ retrieval both use embeddings. Model weights download on first use, so the first
 
 | Extra | Install | Adds |
 |---|---|---|
-| `advanced-nlp` | `pip install "noema[advanced-nlp]"` | Coreference resolution (`fastcoref`). See [[Advanced NLP]] |
-| `langchain` | `pip install "noema[langchain]"` | `NoemaRetriever`. See [[Integrations]] |
-| `llamaindex` | `pip install "noema[llamaindex]"` | `NoemaLlamaIndexRetriever` |
-| `anthropic` | `pip install "noema[anthropic]"` | Exact Claude token counts |
-| `neo4j` | `pip install "noema[neo4j]"` | `Neo4jBackend`. See [[Large Datasets and Backends]] |
-| `rdf` | `pip install "noema[rdf]"` | `RDFBackend` |
+| `advanced-nlp` | `pip install "noema-rag[advanced-nlp]"` | Coreference resolution (`fastcoref`). See [[Advanced NLP]] |
+| `langchain` | `pip install "noema-rag[langchain]"` | `NoemaRetriever`. See [[Integrations]] |
+| `llamaindex` | `pip install "noema-rag[llamaindex]"` | `NoemaLlamaIndexRetriever` |
+| `anthropic` | `pip install "noema-rag[anthropic]"` | Exact Claude token counts |
+| `neo4j` | `pip install "noema-rag[neo4j]"` | `Neo4jBackend`. See [[Large Datasets and Backends]] |
+| `rdf` | `pip install "noema-rag[rdf]"` | `RDFBackend` |
 
-Combine extras with commas: `pip install "noema[langchain,neo4j]"`.
+Combine extras with commas: `pip install "noema-rag[langchain,neo4j]"`.
 
 Each optional module imports its third-party package only when you create the class that needs
 it, so `import noema` works without any extra installed. Creating `NoemaRetriever`,

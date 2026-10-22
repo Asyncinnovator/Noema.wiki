@@ -15,7 +15,7 @@ uv, use `uv run python -m spacy download en_core_web_sm`.
 
 `NoemaRetriever`, `NoemaLlamaIndexRetriever`, `Neo4jBackend`, `RDFBackend` and coreference
 resolution need optional packages. The error names the install command, for example
-`pip install noema[langchain]`. See the extras table in [[Installation]].
+`pip install noema-rag[langchain]`. See the extras table in [[Installation]].
 
 ## The first call is very slow, or fails offline
 

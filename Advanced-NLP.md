@@ -16,7 +16,7 @@ rewrites each mention to the cluster's most specific name first ("It" becomes "G
 Install the extra:
 
 ```bash
-pip install "noema[advanced-nlp]"
+pip install "noema-rag[advanced-nlp]"
 ```
 
 Resolve, then ingest:

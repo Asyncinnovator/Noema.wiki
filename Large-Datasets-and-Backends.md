@@ -57,7 +57,7 @@ on the first `retrieve()`.
 ### Neo4j
 
 ```bash
-pip install "noema[neo4j]"
+pip install "noema-rag[neo4j]"
 ```
 
 ```python
@@ -74,7 +74,7 @@ Writes use `MERGE`, so repeated writes of the same ids update rather than duplic
 ### RDF
 
 ```bash
-pip install "noema[rdf]"
+pip install "noema-rag[rdf]"
 ```
 
 ```python

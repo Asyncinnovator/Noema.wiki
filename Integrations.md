@@ -9,7 +9,7 @@ requires either framework.
 ## LangChain
 
 ```bash
-pip install "noema[langchain]"
+pip install "noema-rag[langchain]"
 ```
 
 ```python
@@ -46,7 +46,7 @@ When nothing is found the retriever returns an empty list.
 ## LlamaIndex
 
 ```bash
-pip install "noema[llamaindex]"
+pip install "noema-rag[llamaindex]"
 ```
 
 ```python
